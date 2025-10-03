@@ -450,9 +450,26 @@ ${fromName}
                 <option value="EUR">EUR (€)</option>
                 <option value="GBP">GBP (£)</option>
                 <option value="NGN">NGN (₦)</option>
-                <option value="INR">INR (₹)</option> {/* will add more currencies later */ }
+                <option value="INR">INR (₹)</option>
+                <option value="CAD">CAD (C$) - Canadian Dollar</option>
+                <option value="RUB">RUB (₽) - Russian Ruble</option>
+                <option value="GHS">GHS (₵) - Ghanaian Cedi</option>
+                <option value="KES">KES (KSh) - Kenyan Shilling</option>
+                <option value="UGX">UGX (USh) - Ugandan Shilling</option>
+                <option value="ZAR">ZAR (R) - South African Rand</option>
+                <option value="XOF">XOF (CFA) - West African CFA Franc</option>
+                <option value="XAF">XAF (CFA) - Central African CFA Franc</option>
+                <option value="OMR">OMR (﷼) - Omani Rial</option>
+                <option value="SAR">SAR (﷼) - Saudi Riyal</option>
+                <option value="AED">AED (د.إ) - UAE Dirham</option>
+                <option value="JPY">JPY (¥) - Japanese Yen</option>
+                <option value="CNY">CNY (¥) - Chinese Yuan</option>
+                <option value="BRL">BRL (R$) - Brazilian Real</option>
+                <option value="MXN">MXN ($) - Mexican Peso</option>
+                <option value="CHF">CHF (Fr.) - Swiss Franc</option>
               </select>
             </div>
+
             <div>
               <label>Shipping Cost</label>
               <input
@@ -525,13 +542,13 @@ ${fromName}
              Download Invoice (PDF)
           </button>
           <button className="email-btn" onClick={sendEmail}>
-            ✉️ Send via Email
+             Send via Email
           </button>
         </div>
       </div>
 
       <footer className="footer">
-        <p>⚡ Happy Invoicing </p>
+        <p> Happy Invoicing </p>
 
       </footer>
     </div>
@@ -539,5 +556,3 @@ ${fromName}
 }
 
 export default App;
-
-
